@@ -9,3 +9,7 @@ Alongside my professional responsibilities, I participated in Evosoft's one-year
 I am currently completing my first semester of the Master's program in Computer Science at ELTE, specializing in Software and Service Architectures. My professional portfolio is intended to demonstrate my technical capabilities through practical projects, proofs of concept, and academic work. It focuses on cloud infrastructure automation, CI/CD workflows, software architecture, and AI-assisted development. I am particularly interested in exploring generative AI, AI agents, and the Model Context Protocol (MCP) within modern software engineering workflows.
 
 My future goal is to deepen my expertise in cloud architecture and artificial intelligence while taking on greater technical responsibilities. Through this portfolio, I aim to demonstrate my professional development, practical problem-solving abilities, and commitment to continuous learning.
+
+## Portfolio projects
+
+- [Terraform Plan Review](https://github.com/bdodo413/terraform-plan-review) detects Terraform resource deletions and replacements before apply. The included demo runs with Python and synthetic plan data.
