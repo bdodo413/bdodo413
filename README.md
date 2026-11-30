@@ -12,4 +12,5 @@ My future goal is to deepen my expertise in cloud architecture and artificial in
 
 ## Portfolio projects
 
+- [AWS Pull Request Preview Environments](https://github.com/bdodo413/aws-pr-preview-environments) is a prototype for deploying, testing, and cleaning up per-PR previews with GitHub Actions, Terraform, and AWS Lambda.
 - [Terraform Plan Review](https://github.com/bdodo413/terraform-plan-review) detects Terraform resource deletions and replacements before apply. The included demo runs with Python and synthetic plan data.
